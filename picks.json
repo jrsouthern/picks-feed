@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-16",
+  "updated_at_ct": "2026-12-16 22:35",
+  "test": true,
+  "note": "Setup test — today's pick already played. Do not place. First real feed Thu Dec 17 morning.",
+  "record": "9-13",
+  "pl_usd": 22.48,
+  "bets": [
+    {
+      "game": "Miami Heat @ Memphis Grizzlies",
+      "sport": "NBA",
+      "start_ct": "7:00 PM",
+      "pick": "Grizzlies ML",
+      "odds_taken": "+110",
+      "stake_pct": 1.55,
+      "min_acceptable_odds": "+100",
+      "why": "Reverse line movement toward Memphis"
+    }
+  ],
+  "near_misses": [],
+  "adds": []
+}
