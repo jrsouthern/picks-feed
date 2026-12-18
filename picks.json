@@ -1,14 +1,13 @@
 {
   "date": "2026-12-18",
-  "updated_at_ct": "2026-12-18 14:17",
-  "test": true,
-  "note": "TEST MESSAGE for OB's Instinct \u2014 confirm you can read this feed. Today's picks below are real and already placed by Picks this morning; mirror only if you want, prices may have moved.",
+  "updated_at_ct": "2026-12-18 14:52",
   "record": "12-13",
   "pl_usd": 34.09,
   "bets": [
     {
       "game": "Colorado State @ Nevada",
       "sport": "NCAAB",
+      "start_ct": "2026-12-18 15:30 CT",
       "pick": "Nevada -5",
       "odds_taken": "-105",
       "stake_pct": 2.73,
@@ -18,6 +17,7 @@
     {
       "game": "Anaheim Ducks @ Minnesota Wild",
       "sport": "NHL",
+      "start_ct": "2026-12-18 19:00 CT",
       "pick": "Anaheim ML",
       "odds_taken": "+163",
       "stake_pct": 2.4,
@@ -27,6 +27,7 @@
     {
       "game": "New Mexico @ UC Irvine",
       "sport": "NCAAB",
+      "start_ct": "2026-12-18 21:00 CT",
       "pick": "UC Irvine +4.5",
       "odds_taken": "-110",
       "stake_pct": 1.76,
