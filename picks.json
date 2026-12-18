@@ -1,20 +1,37 @@
 {
-  "date": "2026-12-16",
-  "updated_at_ct": "2026-12-16 22:35",
+  "date": "2026-12-18",
+  "updated_at_ct": "2026-12-18 14:17",
   "test": true,
-  "note": "Setup test — today's pick already played. Do not place. First real feed Thu Dec 17 morning.",
-  "record": "9-13",
-  "pl_usd": 22.48,
+  "note": "TEST MESSAGE for OB's Instinct \u2014 confirm you can read this feed. Today's picks below are real and already placed by Picks this morning; mirror only if you want, prices may have moved.",
+  "record": "12-13",
+  "pl_usd": 34.09,
   "bets": [
     {
-      "game": "Miami Heat @ Memphis Grizzlies",
-      "sport": "NBA",
-      "start_ct": "7:00 PM",
-      "pick": "Grizzlies ML",
-      "odds_taken": "+110",
-      "stake_pct": 1.55,
-      "min_acceptable_odds": "+100",
-      "why": "Reverse line movement toward Memphis"
+      "game": "Colorado State @ Nevada",
+      "sport": "NCAAB",
+      "pick": "Nevada -5",
+      "odds_taken": "-105",
+      "stake_pct": 2.73,
+      "min_acceptable_odds": "-115",
+      "why": "Action best bet playable to -6, Bovada price beats the -110 market"
+    },
+    {
+      "game": "Anaheim Ducks @ Minnesota Wild",
+      "sport": "NHL",
+      "pick": "Anaheim ML",
+      "odds_taken": "+163",
+      "stake_pct": 2.4,
+      "min_acceptable_odds": "+153",
+      "why": "Kaprizov out, Minnesota starting its backup goalie, sharp money on the dog"
+    },
+    {
+      "game": "New Mexico @ UC Irvine",
+      "sport": "NCAAB",
+      "pick": "UC Irvine +4.5",
+      "odds_taken": "-110",
+      "stake_pct": 1.76,
+      "min_acceptable_odds": "-120",
+      "why": "Action best bet playable to +2, getting the full +4.5 at home"
     }
   ],
   "near_misses": [],
