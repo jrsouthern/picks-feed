@@ -1,40 +1,46 @@
 {
-  "date": "2026-12-18",
-  "updated_at_ct": "2026-12-18 14:52",
-  "record": "12-13",
-  "pl_usd": 34.09,
+  "date": "2026-12-19",
+  "updated_at_ct": "2026-12-19 08:34 AM CT",
+  "record": "14-14",
+  "pl_usd": 36.24,
   "bets": [
     {
-      "game": "Colorado State @ Nevada",
+      "game": "Ohio State vs Kansas",
       "sport": "NCAAB",
-      "start_ct": "2026-12-18 15:30 CT",
-      "pick": "Nevada -5",
-      "odds_taken": "-105",
-      "stake_pct": 2.73,
-      "min_acceptable_odds": "-115",
-      "why": "Action best bet playable to -6, Bovada price beats the -110 market"
+      "start_ct": "11:00 AM CT",
+      "pick": "Ohio State +6.5",
+      "odds_taken": -110,
+      "stake_pct": 0.98,
+      "min_acceptable_odds": -120,
+      "why": "Sharp money on the Buckeyes, Kansas thin and banged up"
     },
     {
-      "game": "Anaheim Ducks @ Minnesota Wild",
-      "sport": "NHL",
-      "start_ct": "2026-12-18 19:00 CT",
-      "pick": "Anaheim ML",
-      "odds_taken": "+163",
-      "stake_pct": 2.4,
-      "min_acceptable_odds": "+153",
-      "why": "Kaprizov out, Minnesota starting its backup goalie, sharp money on the dog"
-    },
-    {
-      "game": "New Mexico @ UC Irvine",
-      "sport": "NCAAB",
-      "start_ct": "2026-12-18 21:00 CT",
-      "pick": "UC Irvine +4.5",
-      "odds_taken": "-110",
-      "stake_pct": 1.76,
-      "min_acceptable_odds": "-120",
-      "why": "Action best bet playable to +2, getting the full +4.5 at home"
+      "game": "Chicago Bears @ Buffalo Bills",
+      "sport": "NFL",
+      "start_ct": "7:20 PM CT",
+      "pick": "Chicago Bears +3.5",
+      "odds_taken": -115,
+      "stake_pct": 0.83,
+      "min_acceptable_odds": -125,
+      "why": "Two verified experts on Chicago, getting the hook over the key 3"
     }
   ],
-  "near_misses": [],
+  "near_misses": [
+    {
+      "game": "Los Angeles Lakers @ Denver Nuggets",
+      "pick": "Lakers +5 / ML +165 or better, only if Luka confirmed in and Denver trade arrivals still out",
+      "trigger": "+5/-110 or ML +165"
+    },
+    {
+      "game": "Stephen F. Austin @ Montana State",
+      "pick": "Stephen F. Austin +7.5",
+      "trigger": "+7.5/-115 or better"
+    },
+    {
+      "game": "Texas Tech @ Miami",
+      "pick": "Texas Tech +8.5 or Under 63.5",
+      "trigger": "+8.5/-110 or U63.5/-110"
+    }
+  ],
   "adds": []
 }
